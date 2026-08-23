@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Probability & Statistics - Learn GATE DA</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f5f7fb;
+            color: #222;
+        }
+
+        header {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 30px;
+        }
+
+        header p {
+            margin-top: 10px;
+        }
+
+        .container {
+            max-width: 950px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+
+        .topic {
+            background: white;
+            margin-bottom: 15px;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+        }
+
+        .topic h2 {
+            margin-top: 0;
+            font-size: 20px;
+        }
+
+        .topic p {
+            color: #555;
+        }
+
+        .back {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 11px 20px;
+            background: #2563eb;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #172554;
+            color: white;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>📊 Probability & Statistics</h1>
+    <p>GATE DA — Section 1</p>
+</header>
+
+<div class="container">
+
+    <div class="topic">
+        <h2>1. Counting</h2>
+        <p>Permutation and Combination</p>
+    </div>
+
+    <div class="topic">
+        <h2>2. Probability Basics</h2>
+        <p>Probability axioms, sample space and events.</p>
+    </div>
+
+    <div class="topic">
+        <h2>3. Independent & Mutually Exclusive Events</h2>
+        <p>Understand independence and mutually exclusive events.</p>
+    </div>
+
+    <div class="topic">
+        <h2>4. Marginal, Conditional & Joint Probability</h2>
+        <p>Learn different types of probability and their relationships.</p>
+    </div>
+
+    <div class="topic">
+        <h2>5. Bayes Theorem</h2>
+        <p>Bayes theorem and its applications.</p>
+    </div>
+
+    <div class="topic">
+        <h2>6. Conditional Expectation & Variance</h2>
+        <p>Conditional expectation and conditional variance.</p>
+    </div>
+
+    <div class="topic">
+        <h2>7. Measures of Central Tendency</h2>
+        <p>Mean, median and mode.</p>
+    </div>
+
+    <div class="topic">
+        <h2>8. Standard Deviation</h2>
+        <p>Variance and standard deviation.</p>
+    </div>
+
+    <div class="topic">
+        <h2>9. Correlation & Covariance</h2>
+        <p>Relationship between variables and their measures.</p>
+    </div>
+
+    <div class="topic">
+        <h2>10. Random Variables</h2>
+        <p>Random variables and their properties.</p>
+    </div>
+
+    <div class="topic">
+        <h2>11. Discrete Random Variables</h2>
+        <p>Discrete random variables and probability mass functions (PMF).</p>
+    </div>
+
+    <div class="topic">
+        <h2>12. Discrete Distributions</h2>
+        <p>Uniform, Bernoulli and Binomial distributions.</p>
+    </div>
+
+    <div class="topic">
+        <h2>13. Continuous Random Variables</h2>
+        <p>Continuous random variables and probability distribution functions (PDF).</p>
+    </div>
+
+    <div class="topic">
+        <h2>14. Continuous Distributions</h2>
+        <p>Uniform, Exponential, Poisson, Normal and Standard Normal distributions.</p>
+    </div>
+
+    <div class="topic">
+        <h2>15. t-Distribution</h2>
+        <p>Student's t-distribution and its properties.</p>
+    </div>
+
+    <div class="topic">
+        <h2>16. Chi-Squared Distribution</h2>
+        <p>Chi-squared distribution and its applications.</p>
+    </div>
+
+    <div class="topic">
+        <h2>17. Cumulative Distribution Function</h2>
+        <p>Understanding and calculating CDF.</p>
+    </div>
+
+    <div class="topic">
+        <h2>18. Conditional PDF</h2>
+        <p>Conditional probability density functions.</p>
+    </div>
+
+    <div class="topic">
+        <h2>19. Central Limit Theorem</h2>
+        <p>Understanding the Central Limit Theorem and its applications.</p>
+    </div>
+
+    <div class="topic">
+        <h2>20. Confidence Interval</h2>
+        <p>Confidence intervals and estimation.</p>
+    </div>
+
+    <div class="topic">
+        <h2>21. Hypothesis Testing</h2>
+        <p>z-test, t-test and chi-squared test.</p>
+    </div>
+
+    <a class="back" href="index.html">← Back to Home</a>
+
+</div>
+
+<footer>
+    <p>© 2026 Learn GATE DA</p>
+</footer>
+
+</body>
+</html>
