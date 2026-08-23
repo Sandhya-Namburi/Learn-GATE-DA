@@ -1,17 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Probability & Statistics - Learn GATE DA</title>
+    <title>Probability & Statistics | Learn GATE DA</title>
 
     <style>
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
         body {
             font-family: Arial, sans-serif;
-            margin: 0;
             background: #f5f7fb;
             color: #222;
+            line-height: 1.6;
         }
 
         header {
@@ -22,12 +30,8 @@
         }
 
         header h1 {
-            margin: 0;
             font-size: 30px;
-        }
-
-        header p {
-            margin-top: 10px;
+            margin-bottom: 8px;
         }
 
         .container {
@@ -38,162 +42,218 @@
 
         .topic {
             background: white;
-            margin-bottom: 15px;
-            padding: 20px;
+            padding: 25px;
+            margin-bottom: 20px;
             border-radius: 12px;
-            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
         }
 
         .topic h2 {
-            margin-top: 0;
-            font-size: 20px;
+            color: #172554;
+            margin-bottom: 12px;
         }
 
-        .topic p {
-            color: #555;
+        .formula {
+            background: #eef2ff;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+            font-size: 17px;
+        }
+
+        .example {
+            background: #f8fafc;
+            padding: 15px;
+            border-left: 4px solid #2563eb;
+            margin-top: 15px;
+        }
+
+        .question {
+            background: #fff7ed;
+            padding: 18px;
+            border-radius: 10px;
+            margin-top: 15px;
         }
 
         .back {
             display: inline-block;
-            margin-top: 15px;
-            padding: 11px 20px;
+            margin-top: 10px;
             background: #2563eb;
             color: white;
-            text-decoration: none;
+            padding: 11px 20px;
             border-radius: 8px;
+            text-decoration: none;
         }
 
         footer {
-            text-align: center;
-            padding: 20px;
             background: #172554;
             color: white;
+            text-align: center;
+            padding: 20px;
             margin-top: 30px;
         }
+
     </style>
+
 </head>
 
 <body>
 
 <header>
+
     <h1>📊 Probability & Statistics</h1>
+
     <p>GATE DA — Section 1</p>
+
 </header>
+
 
 <div class="container">
 
+
+    <!-- TOPIC 1 -->
+
     <div class="topic">
+
         <h2>1. Counting</h2>
-        <p>Permutation and Combination</p>
+
+        <p>
+            Counting is used to determine the number of possible
+            arrangements or selections.
+        </p>
+
+        <h3>Permutation</h3>
+
+        <p>
+            Permutation is used when <b>order matters</b>.
+        </p>
+
+        <div class="formula">
+
+            nPr = n! / (n-r)!
+
+        </div>
+
+
+        <h3>Combination</h3>
+
+        <p>
+            Combination is used when <b>order does not matter</b>.
+        </p>
+
+        <div class="formula">
+
+            nCr = n! / [r!(n-r)!]
+
+        </div>
+
+
+        <div class="example">
+
+            <b>Example:</b>
+
+            <p>
+                How many ways can 3 students be selected
+                from 5 students?
+            </p>
+
+            <p>
+                Here order does not matter.
+            </p>
+
+            <p>
+                Therefore:
+            </p>
+
+            <p>
+                ⁵C₃ = 10
+            </p>
+
+        </div>
+
     </div>
+
+
+    <!-- GATE QUESTION -->
 
     <div class="topic">
-        <h2>2. Probability Basics</h2>
-        <p>Probability axioms, sample space and events.</p>
+
+        <h2>🎯 GATE-style Question</h2>
+
+        <div class="question">
+
+            <p>
+                A committee of 2 students is selected from
+                5 students. In how many different ways can
+                the committee be formed?
+            </p>
+
+            <p><b>A)</b> 5</p>
+            <p><b>B)</b> 10</p>
+            <p><b>C)</b> 20</p>
+            <p><b>D)</b> 25</p>
+
+            <br>
+
+            <p><b>Answer: B) 10</b></p>
+
+            <p>
+                Since the order of students does not matter,
+                we use combination.
+            </p>
+
+            <p>
+                ⁵C₂ = 5! / (2! × 3!) = 10
+            </p>
+
+        </div>
+
     </div>
+
+
+    <!-- TOPIC LIST -->
 
     <div class="topic">
-        <h2>3. Independent & Mutually Exclusive Events</h2>
-        <p>Understand independence and mutually exclusive events.</p>
+
+        <h2>📚 Section 1 — Topics</h2>
+
+        <p>✓ Counting</p>
+        <p>→ Probability axioms</p>
+        <p>→ Sample space and events</p>
+        <p>→ Independent events</p>
+        <p>→ Mutually exclusive events</p>
+        <p>→ Marginal, conditional and joint probability</p>
+        <p>→ Bayes Theorem</p>
+        <p>→ Conditional expectation and variance</p>
+        <p>→ Mean, median, mode and standard deviation</p>
+        <p>→ Correlation and covariance</p>
+        <p>→ Random variables</p>
+        <p>→ Probability mass functions</p>
+        <p>→ Probability distributions</p>
+        <p>→ CDF and Conditional PDF</p>
+        <p>→ Central Limit Theorem</p>
+        <p>→ Confidence interval</p>
+        <p>→ z-test</p>
+        <p>→ t-test</p>
+        <p>→ Chi-squared test</p>
+
     </div>
 
-    <div class="topic">
-        <h2>4. Marginal, Conditional & Joint Probability</h2>
-        <p>Learn different types of probability and their relationships.</p>
-    </div>
 
-    <div class="topic">
-        <h2>5. Bayes Theorem</h2>
-        <p>Bayes theorem and its applications.</p>
-    </div>
+    <a href="index.html" class="back">
+        ← Back to Home
+    </a>
 
-    <div class="topic">
-        <h2>6. Conditional Expectation & Variance</h2>
-        <p>Conditional expectation and conditional variance.</p>
-    </div>
-
-    <div class="topic">
-        <h2>7. Measures of Central Tendency</h2>
-        <p>Mean, median and mode.</p>
-    </div>
-
-    <div class="topic">
-        <h2>8. Standard Deviation</h2>
-        <p>Variance and standard deviation.</p>
-    </div>
-
-    <div class="topic">
-        <h2>9. Correlation & Covariance</h2>
-        <p>Relationship between variables and their measures.</p>
-    </div>
-
-    <div class="topic">
-        <h2>10. Random Variables</h2>
-        <p>Random variables and their properties.</p>
-    </div>
-
-    <div class="topic">
-        <h2>11. Discrete Random Variables</h2>
-        <p>Discrete random variables and probability mass functions (PMF).</p>
-    </div>
-
-    <div class="topic">
-        <h2>12. Discrete Distributions</h2>
-        <p>Uniform, Bernoulli and Binomial distributions.</p>
-    </div>
-
-    <div class="topic">
-        <h2>13. Continuous Random Variables</h2>
-        <p>Continuous random variables and probability distribution functions (PDF).</p>
-    </div>
-
-    <div class="topic">
-        <h2>14. Continuous Distributions</h2>
-        <p>Uniform, Exponential, Poisson, Normal and Standard Normal distributions.</p>
-    </div>
-
-    <div class="topic">
-        <h2>15. t-Distribution</h2>
-        <p>Student's t-distribution and its properties.</p>
-    </div>
-
-    <div class="topic">
-        <h2>16. Chi-Squared Distribution</h2>
-        <p>Chi-squared distribution and its applications.</p>
-    </div>
-
-    <div class="topic">
-        <h2>17. Cumulative Distribution Function</h2>
-        <p>Understanding and calculating CDF.</p>
-    </div>
-
-    <div class="topic">
-        <h2>18. Conditional PDF</h2>
-        <p>Conditional probability density functions.</p>
-    </div>
-
-    <div class="topic">
-        <h2>19. Central Limit Theorem</h2>
-        <p>Understanding the Central Limit Theorem and its applications.</p>
-    </div>
-
-    <div class="topic">
-        <h2>20. Confidence Interval</h2>
-        <p>Confidence intervals and estimation.</p>
-    </div>
-
-    <div class="topic">
-        <h2>21. Hypothesis Testing</h2>
-        <p>z-test, t-test and chi-squared test.</p>
-    </div>
-
-    <a class="back" href="index.html">← Back to Home</a>
 
 </div>
 
+
 <footer>
+
     <p>© 2026 Learn GATE DA</p>
+
 </footer>
 
 </body>
+
 </html>
